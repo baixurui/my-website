@@ -1,0 +1,29 @@
+@import "tailwindcss";
+
+html {
+  scroll-behavior: smooth;
+}
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+:root {
+  --particle-color: 51 65 85;
+  --particle-bg: 248 250 252;
+}
+
+.dark {
+  --particle-color: 0 255 255;
+  --particle-bg: 10 10 10;
+}
+
+.vignette {
+  background: radial-gradient(
+    ellipse at center,
+    transparent 40%,
+    rgb(var(--particle-bg)) 100%
+  );
+}
+
+.nav-blur {
+  transition: background-color 0.3s ease, backdrop-filter 0.3s ease;
+}

@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="白白白的个人品牌站 — 全栈工程师，专注于构建高性能 Web 应用，热爱开源与技术创新。" />
+    <meta property="og:title" content="白白白 — 全栈工程师" />
+    <meta property="og:description" content="专注于构建高性能 Web 应用，热爱开源与技术创新。" />
+    <meta property="og:image" content="https://example.github.io/my-website/images/og-image.png" />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://example.github.io/my-website/" />
+    <title>白白白 — 全栈工程师</title>
+    <script>
+      (function () {
+        const theme = localStorage.getItem('theme')
+        if (
+          theme === 'dark' ||
+          (!theme && window.matchMedia('(prefers-color-scheme: dark)').matches)
+        ) {
+          document.documentElement.classList.add('dark')
+        }
+      })()
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
