@@ -45,7 +45,7 @@ export default function AboutSection() {
         {/* Brand tag */}
         <div className="mt-10 text-center">
           <span className="inline-block rounded-full px-5 py-2 text-sm font-medium bg-gray-900 text-white dark:bg-white dark:text-gray-900">
-            赋范空间
+            小白之家
           </span>
         </div>
       </div>
